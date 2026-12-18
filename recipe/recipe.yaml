@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.11.6"
+  version: "0.11.7"
 
 package:
   name: fps-kernels
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/f/fps-kernels/fps_kernels-${{ version }}.tar.gz
-    sha256: 874fb61b8e58dfee501cd2c2f4fc9bc51fc759aa30f2b8067f5dacfd5356ad7d
+    sha256: 11da2a59068d281daea245dbec124824b0c4966945d6a3721027699ef8aea187
 
 build:
   noarch: python
@@ -27,7 +27,7 @@ requirements:
     - anyio
     - fastapi-core
     - fps
-    - jupyverse-api >=0.15.2,<0.16.0
+    - jupyverse-api >=0.15.2,<0.17.0
     - jupyverse-auth >=0.2.0,<0.3.0
     - jupyverse-file-watcher >=0.1.0,<0.2.0
     - jupyverse-frontend >=0.1.0,<0.2.0
